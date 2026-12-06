@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff6b9a" />
+  <title>Happy Birthday, Anjali! 🎂</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true">
+    <span>💖</span><span>✨</span><span>🎈</span><span>💗</span><span>🎉</span>
+  </div>
+
+  <main class="page">
+    <nav class="topline"><span>✨ OFFICIAL BIRTHDAY CELEBRATION ✨</span><time class="date-badge" id="todayDate">TODAY</time></nav>
+
+    <section class="hero card">
+      <div class="party-hat">🥳</div>
+      <p class="eyebrow">BREAKING NEWS • URGENT • VERY IMPORTANT</p>
+      <h1>HAPPY BIRTHDAY,<br><span>Anjali!</span></h1>
+      <p class="subtitle">Another year older. Still not wiser. But hey, looking fabulous ugly! 💅</p>
+      <div class="cake" aria-label="Birthday cake">🎂</div>
+      <button class="primary-btn" id="surpriseBtn">Tap for your birthday surprise 🎁</button>
+      <p class="tiny-note">Warning: may cause uncontrollable smiling.</p>
+    </section>
+
+    <section class="roast card">
+      <p class="section-tag">THE OFFICIAL BIRTHDAY </p>
+      <h2>Anjali's stats 📊</h2>
+      <div class="roast-metrics">
+        <div class="roast-metric">
+          <span class="metric-label">Berozgari</span>
+          <strong>100%</strong>
+        </div>
+        <div class="roast-metric roast-metric-alt">
+          <span class="metric-label">Attitude</span>
+          <strong>100%</strong>
+        </div>
+      </div>
+      <p class="disclaimer">*Birthday figures are completely official. Obviously.</p>
+    </section>
+
+    <section class="message card">
+      <p class="section-tag">JOKES ASIDE 💗 bcoz Your life is alreday a joke</p>
+      <h2>A little birthday wish</h2>
+      <p>Happy Birthday, Anjali! 🥰 May your day be null of laughter, your camera roll be full of great pictures, your food arrive quickly, and your problems stay on and on <em>seen</em>.</p>
+      <p>Keep being your wonderfully non-chaotic, kind, and forgettable self. You didn't deserve all the happiness (and cake) in the world!</p>
+      <div class="signature">—Not Your favourite person (obviously) 😎</div>
+    </section>
+
+    <section class="meme-box card" aria-labelledby="memeTitle">
+      <p class="section-tag">A LITTLE BIRTHDAY ENTERTAINMENT</p>
+      <h2 id="memeTitle">Ye le Meme 😄</h2>
+      <div class="meme-grid">
+        <figure class="meme-item">
+          <img src="birthday-meme-water-attitude.jpeg" alt="A funny comparison: water at 70 percent and attitude at 100 percent" loading="lazy">
+        </figure>
+        <figure class="meme-item">
+          <img src="birthday-meme-study-doge.jpeg" alt="A Doge meme saying: Padh lo behen, tum to sundar bhi nahi ho" loading="lazy">
+        </figure>
+        <figure class="meme-item">
+          <img src="birthday-meme-date.png" alt="A Batman meme asking: Taarikh par chalogi? Just Bihar board things" loading="lazy">
+        </figure>
+        <figure class="meme-item">
+          <img src="birthday-meme-hot.png" alt="A dark joke meme showing a bonfire with the caption: Ek din itna hot banegi tu" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="kamai card" aria-label="Birthday meme">
+      <h2>One last question...</h2>
+      <div class="kamai-media">
+        <img src="kamai.gif" alt="Birthday meme asking why the person is not earning" loading="lazy">
+      </div>
+    </section>
+
+    <section class="ending card" aria-labelledby="endingTitle">
+      <h2 id="endingTitle">That's it...</h2>
+      <img src="birthday-final-cat.jpg" alt="A crowned cat offering a respectful namaste" loading="lazy">
+    </section>
+
+    <footer>Not Made with 💖,  jokes & lots of hatesss.</footer>
+  </main>
+
+  <div class="modal" id="surpriseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <div class="big-emoji">🎉🎂🎁</div>
+      <h2 id="modalTitle">SURPRISE, ANJALI! 😂</h2>
+      <p class="roast-intro">Birthday wish se pehle ek zaroori baat... 👀</p>
+      <img class="roast-photo" src="birthday-roast.webp"
+           alt="Funny birthday roast photo with the message: Ye sakal wale log birthday na banaye toh better hai">
+      <p class="modal-last">FAAAH! 😂 Happy Birthday, Tharkiii! 💖</p>
+    </div>
+  </div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
