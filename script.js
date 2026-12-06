@@ -4,7 +4,8 @@ const closeModal = document.getElementById('closeModal');
 const confettiLayer = document.getElementById('confettiLayer');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let lastFocusedElement = null;
-
+const surpriseSound = new Audio('fahhh_KcgAXfs.mp3');
+surpriseSound.preload = 'auto';
 const todayDate = document.getElementById('todayDate');
 const now = new Date();
 const birthdayDate = new Date(2008, now.getMonth(), now.getDate());
@@ -17,38 +18,16 @@ todayDate.textContent = new Intl.DateTimeFormat('en-IN', {
 }).format(birthdayDate);
 
 function playFaahSound() {
-  // A short, silly "faah" style sound made in-browser (no audio file needed).
   try {
-    const AudioContext = window.AudioContext || window.webkitAudioContext;
-    if (!AudioContext) return;
-    const ctx = new AudioContext();
-    const now = ctx.currentTime;
+    surpriseSound.pause();
+    surpriseSound.currentTime = 0;
 
-    const oscillator = ctx.createOscillator();
-    const gain = ctx.createGain();
-    const filter = ctx.createBiquadFilter();
-
-    oscillator.type = 'sawtooth';
-    oscillator.frequency.setValueAtTime(420, now);
-    oscillator.frequency.exponentialRampToValueAtTime(105, now + 0.48);
-    filter.type = 'lowpass';
-    filter.frequency.setValueAtTime(1200, now);
-    filter.frequency.exponentialRampToValueAtTime(260, now + 0.5);
-    gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(0.22, now + 0.04);
-    gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.52);
-
-    oscillator.connect(filter);
-    filter.connect(gain);
-    gain.connect(ctx.destination);
-    oscillator.start(now);
-    oscillator.stop(now + 0.54);
-    oscillator.onended = () => ctx.close();
+    const playback = surpriseSound.play();
+    if (playback) playback.catch(() => {});
   } catch (error) {
-    // Sound is optional; the surprise still works if audio is unavailable.
+    // The surprise still works if audio playback is unavailable.
   }
 }
-
 function celebrate() {
   if (reducedMotion.matches) return;
 
